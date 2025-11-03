@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Plans | Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { padding-top: 90px; }
+    </style>
+    </head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-brand"><h2>Portfolio</h2></div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html#home" class="nav-link">Home</a></li>
+                <li><a href="index.html#story" class="nav-link">My Story</a></li>
+                <li><a href="plans.html" class="nav-link">Current Work</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="projects-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">My Plans</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Add your roadmap, goals, and upcoming work here.</p>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image"></div>
+                    <div class="project-info">
+                        <h3>Coming soon</h3>
+                        <p>You can edit this page to list your upcoming plans.</p>
+                        <div class="project-tech">
+                            <span>Q1 Goals</span>
+                            <span>Learning</span>
+                            <span>Milestones</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="empty-state" style="margin-top:2rem;">
+                <i class="fas fa-list-check"></i>
+                <p>Build out your plans content here.</p>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
+
+

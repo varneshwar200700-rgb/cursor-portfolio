@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | varneshwar</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h2>Portfolio</h2>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#story" class="nav-link">My Story</a></li>
+                <li><a href="plans.html" class="nav-link">Current Work</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><button id="adminToggle" class="admin-toggle"><i class="fas fa-cog"></i> Admin</button></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Showcase Hero Section -->
+    <section id="home" class="hero showcase-hero">
+        <!-- optional background image behind the slideshow -->
+        <img src="images/stock.jpg" alt="Background" class="showcase-bg" id="showcaseBg" />
+        
+
+        <!-- central media area for your photo/video -->
+        <div class="showcase-media" aria-label="Primary visual" id="showcaseMedia" data-slides="images/photo1.png,images/photo2.png,images/photo3.png" data-interval="5000">
+            <img src="" alt="Your showcase visual" id="showcaseImage" class="showcase-image" />
+            <div class="showcase-image-fallback">
+                <i class="fas fa-user-astronaut"></i>
+            </div>
+            <div class="showcase-gradient"></div>
+            <button class="showcase-arrow prev" id="showcasePrev" aria-label="Previous image">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="showcase-arrow next" id="showcaseNext" aria-label="Next image">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+    </section>
+
+    <!-- My Story Section -->
+    <section id="story" class="story-section">
+        <!-- optional background image for My Story -->
+        <img src="images/my story.jpg" alt="Story Background" class="story-bg" id="storyBg" />
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">My Story</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="story-content">
+                <div class="story-text">
+                    <p class="story-intro">
+                        Welcome to my journey! I'm a dedicated professional passionate about creating impactful solutions and meaningful experiences.
+                    </p>
+                    <div class="story-timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-year">2024</div>
+                            <div class="timeline-content">
+                                <h3>Current Focus</h3>
+                                <p>Continuously learning and growing while working on exciting projects that push boundaries.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2022</div>
+                            <div class="timeline-content">
+                                <h3>Professional Growth</h3>
+                                <p>Expanded my skillset and took on more challenging projects, collaborating with talented teams.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2020</div>
+                            <div class="timeline-content">
+                                <h3>Beginning</h3>
+                                <p>Started my professional journey with enthusiasm and a drive to make a difference.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="story-image">
+                    <div class="story-card">
+                        <div class="card-content">
+                            <h3>Passion & Purpose</h3>
+                            <p>I believe in creating work that matters, solving problems that make a difference, and continuously evolving with the industry.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Current Work Section -->
+    <section id="work" class="work-section">
+        <div class="container">
+            <div class="section-header" id="workHeaderLink">
+                <h2 class="section-title">Currently Working On</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="work-grid" id="workGrid">
+                <!-- Work items will be dynamically loaded here -->
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Skills & Expertise</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <i class="fas fa-palette"></i>
+                    <h4>Design</h4>
+                </div>
+                <div class="skill-item">
+                    <i class="fas fa-code"></i>
+                    <h4>Development</h4>
+                </div>
+                <div class="skill-item">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h4>Mobile</h4>
+                </div>
+                <div class="skill-item">
+                    <i class="fas fa-database"></i>
+                    <h4>backend</h4>
+                </div>
+                <div class="skill-item">
+                    <i class="fas fa-cloud"></i>
+                    <h4>Cloud</h4>
+                </div>
+                <div class="skill-item">
+                    <i class="fas fa-chart-line"></i>
+                    <h4>Analytics</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">I'd love to hear from you. Let's connect!</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>your.email@example.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Your City, Country</p>
+                        </div>
+                    </div>
+                    <div class="contact-social">
+                        <a href="https://www.instagram.com" target="_blank" class="social-icon instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.facebook.com" target="_blank" class="social-icon facebook">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/varneshwar-b-479669380?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" class="social-icon linkedin">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 varnesh. All rights reserved.</p>
+                <div class="footer-social">
+                    <a href="https://www.instagram.com/_xzvarnesh7?igsh=MTczNDlmYnV3dXd6dQ%3D%3D&utm_source=qr" target="_blank" class="social-icon instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://www.facebook.com/share/1XPE9xSf5t/?mibextid=wwXIfr" target="_blank" class="social-icon facebook">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/varneshwar-b-479669380?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" class="social-icon linkedin">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Admin Panel Modal -->
+    <div id="adminModal" class="admin-modal">
+        <div class="admin-modal-content">
+            <div class="admin-modal-header">
+                <h2><i class="fas fa-cog"></i> Admin Panel</h2>
+                <button class="close-modal" id="closeAdminModal">&times;</button>
+            </div>
+            <div class="admin-tabs">
+                <button class="tab-btn active" data-tab="work">Current Work</button>
+            </div>
+            
+            <!-- Work Tab -->
+            <div class="admin-tab-content active" id="workTab">
+                <div class="admin-section-header">
+                    <h3>Manage Current Work</h3>
+                    <button class="btn btn-primary" id="addWorkBtn">
+                        <i class="fas fa-plus"></i> Add Work Item
+                    </button>
+                </div>
+                <div class="admin-list" id="workList">
+                    <!-- Work items list will be loaded here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Add/Edit Modal -->
+    <div id="formModal" class="form-modal">
+        <div class="form-modal-content">
+            <div class="form-modal-header">
+                <h2 id="formModalTitle">Add Item</h2>
+                <button class="close-modal" id="closeFormModal">&times;</button>
+            </div>
+            <form id="itemForm">
+                <input type="hidden" id="itemId" name="itemId">
+                <input type="hidden" id="itemType" name="itemType">
+                
+                <div class="form-group">
+                    <label for="itemTitle">Title *</label>
+                    <input type="text" id="itemTitle" name="title" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="itemDescription">Description *</label>
+                    <textarea id="itemDescription" name="description" rows="4" required></textarea>
+                </div>
+                
+                <div class="form-group" id="techGroup" style="display: none;">
+                    <label for="itemTech">Technologies (comma-separated)</label>
+                    <input type="text" id="itemTech" name="tech" placeholder="React, Node.js, MongoDB">
+                </div>
+                
+                <div class="form-group" id="linkGroup" style="display: none;">
+                    <label for="itemLink">Project Link</label>
+                    <input type="url" id="itemLink" name="link" placeholder="https://example.com">
+                </div>
+                
+                <div class="form-group" id="tagsGroup">
+                    <label for="itemTags">Tags (comma-separated) *</label>
+                    <input type="text" id="itemTags" name="tags" required placeholder="Development, Design">
+                </div>
+                
+                <div class="form-group" id="iconGroup">
+                    <label for="itemIcon">Icon Class (Font Awesome)</label>
+                    <input type="text" id="itemIcon" name="icon" placeholder="fas fa-code">
+                    <small>Example: fas fa-code, fas fa-rocket, fas fa-lightbulb</small>
+                </div>
+                
+                <div class="form-actions">
+                    <button type="button" class="btn btn-secondary" id="cancelFormBtn">Cancel</button>
+                    <button type="submit" class="btn btn-primary">Save</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Delete Confirmation Modal -->
+    <div id="deleteModal" class="delete-modal">
+        <div class="delete-modal-content">
+            <h3>Confirm Delete</h3>
+            <p>Are you sure you want to delete this item? This action cannot be undone.</p>
+            <div class="delete-actions">
+                <button class="btn btn-secondary" id="cancelDeleteBtn">Cancel</button>
+                <button class="btn btn-danger" id="confirmDeleteBtn">Delete</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="crud.js"></script>
+</body>
+</html>
+
